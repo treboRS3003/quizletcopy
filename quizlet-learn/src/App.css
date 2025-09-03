@@ -1,0 +1,17 @@
+/* App.css */
+.wrap, .main-link {
+  font-family: system-ui, sans-serif;
+}
+.wrap {
+  max-width: 720px;
+  margin: 4rem auto;
+  padding: 2rem;
+  border: 1px solid #eee;
+  border-radius: 12px;
+}
+.main-link {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  text-decoration: none;
+}

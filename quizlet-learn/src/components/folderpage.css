@@ -1,0 +1,8 @@
+/* src/app/page/[slug]/page.module.css */
+.wrap {
+  max-width: 720px;
+  margin: 4rem auto;
+  padding: 2rem;
+  border: 1px solid #eee;
+  border-radius: 12px;
+}
